@@ -1,6 +1,6 @@
 ---
-title: suggestion for an alignment of sosa with schema.org 
-description: an extension of chapter 7 in https://w3c.github.io/sdw-sosa-ssn/ssn/, similar to the DOLCE-alignment
+title: deprecated - suggestion for an alignment of sosa with schema.org 
+description: below was a suggestion to interact between sosa and schema.org, due to a range of differences between the initiatives, a strict alignment is unfeasible and therefore these efforts are discontinued 
 ---
 
 ### 7.2.4 Schema.org Alignment Module
