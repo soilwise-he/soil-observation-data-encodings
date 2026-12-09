@@ -91,7 +91,7 @@ R2RML is powerfull in transforming observation csv data to rdf. However it is no
 
 [Read more about our work on RML](./RML/)
 
-### RO-Crate
+#### RO-Crate
 
 RO-Crate (Research Object Crate) is a lightweight, machine-readable packaging standard for research data, metadata, workflows, and related digital objects.
 It builds on web standards such as JSON-LD and schema.org to create FAIR (Findable, Accessible, Interoperable, Reusable) research assets.
@@ -107,9 +107,15 @@ parse the data in the relevant context. We've further explored this datamap conv
 
 [Read more about RO-Crate](./RO-CRATE/)
 
-### FAIR Digital Objects
+#### DataPackage - TableSchema
 
-FAIR Digital Objects originate from the academic community as well, where RO-Crate is quite flexible, FDO is more strict to enable machine actionability.
+TableSchema within DataPackage is a packaging approach for tabular data originating from the Open Data Community. It is a leightweight approach to annotate observation datasets. Minor extension is required to capture the full richness of observation data.
+
+[Read more about TableSchema](./DATAPACKAGE/)
+
+#### FAIR Digital Objects
+
+FAIR Digital Objects originate from the academic FAIR community. Where RO-Crate and TableSchema are quite flexible, FDO is more strict to enable machine actionability. However the implementation of an FDO can actually contain RO-Crate or TableSchemas.
 
 [Read more about FDO](./FDO/)
 
