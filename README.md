@@ -53,20 +53,27 @@ Some existing initiatives for guidance on data dictionaries:
 
 We have not identified a single approach which can describe an observation in its full richness, as well as derive this information from a set of csv's in a user friendly way. For that reason we propose a dedicated approach to annotate observation data, using a structured data dictionary.
 
-#### OMS-tab
+Examples of dataset deposits including a data dictionary:
 
-This novel approach has been drafted to capture data model specific metadata on a dataset consisting of one or more csv files containing (soil) observation data. It structures current data dictionary efforts, to make those efforts more reusable.
+- [Soils for africa campaign](https://zenodo.org/records/20810351?preview_file=soils4africa_spectral_predictions_metadata.csv)
+- [EJP Flanders double sampling soil data](https://zenodo.org/records/15114209?preview_file=EJPsoil_LUCAS22_Double_sampling_BE_Flanders_Soildata.csv)
+- [10.1073/pnas.2317332121](https://doi.org/10.1073/pnas.2317332121) See `README.txt` in script.zip
 
-[Read more about OMS-tab](./OMS-tab/)
-
+Our main aim is to provide guidance on increasing the machine reuse of the data dictionary efforts.
 
 #### Excel templates
 
 We've used excel templates to design the approach. We've identified typical layouts of observation datasets, and for each of them created an Excel template to identify the relevant metadata elements.
 
-The Simple CSV approach is an interesting starting point to understand the OMS conventions. The template illustrates the aspects involved in capturing data about an observation on a soil profile or measurement on a prepared soil sample.
+The template approach is an interesting starting point to understand the OMS conventions. The template illustrates the aspects involved in capturing data about an observation on a soil profile or measurement on a prepared soil sample.
 
 [Read more about the Excel Templates](./ExcelTemplates/)
+
+#### OMS-tab
+
+The work on ExcelTemplates resulted in an approach to capture data model specific metadata on a dataset consisting of one or more csv files containing (soil) observation data. It structures current data dictionary efforts, to make those efforts more reusable.
+
+[Read more about OMS-tab](./OMS-tab/)
 
 #### CSV on the Web
 
@@ -80,7 +87,7 @@ Our research on CSV-W indicated that it is possible to use the technology to ann
 
 [R2RML](https://www.w3.org/TR/r2rml/) is a W3C standard language designed to map relational database content into RDF (Resource Description Framework) datasets. It allows users to define customized mappings that transform relational data into RDF, enabling integration with the Semantic Web. The mappings are expressed as RDF graphs using Turtle syntax. 
 
-R2RML is powerfull in transforming observation csv data to rdf. However it is not a technology easily adopted by soil scientists. Our idea is to write tooling which is able to transform OMS-tab to RML, and subsequently use RML tooling to transform the csv data to RDF
+R2RML is powerfull in transforming observation csv data to rdf. However it is not a technology easily adopted by soil scientists. Our idea is to write tooling which is able to transform OMS-tab to RML, and subsequently use RML tooling to transform the csv data to RDF. The RDF data itself can then be included in the repository deposit.
 
 [Read more about our work on RML](./RML/)
 
@@ -93,9 +100,18 @@ The approach is domain-agnostic and has been adopted across multiple scientific 
 By using linked data principles, RO-Crate enables both human and machine interpretation of research outputs.
 Community-developed profiles extend the core specification for particular research domains and use cases.
 
-We've explored conventions within the RO-Crate community to enable semantics in data dictionaries. RO-Crate does offer an extra layer of data discovery in the FAIR ecosystem, and can be combined with OMS-tab.
+RO-Crate, combined with [FAIR signposting](https://signposting.org/FAIR), offers a way for machines to identify which (meta)data files are included in a repository deposit. 
+
+Within the RO-Crate community there is also an extension which condiders the aspect of describing the dataset in such a way, a machine is able to
+parse the data in the relevant context. We've further explored this datamap convention to further describe datasets. 
 
 [Read more about RO-Crate](./RO-CRATE/)
+
+### FAIR Digital Objects
+
+FAIR Digital Objects originate from the academic community as well, where RO-Crate is quite flexible, FDO is more strict to enable machine actionability.
+
+[Read more about FDO](./FDO/)
 
 ### OMS as GML
 
