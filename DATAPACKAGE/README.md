@@ -15,97 +15,100 @@ SO001 | SITE01 | 2026-05-10 | 0 | 10 | 1.25 | 18.5 | 85 | 1.32 | 24
 SO002 | SITE01 | 2026-05-10 | 10 | 30 | 0.95 | 12.2 | 72 | 1.41 | 28
 SO003 | SITE02 | 2026-05-11 | 0 | 10 | 1.42 | 22.1 | 91 | 1.27 | 19
 
-Which is described by a table_schema:
+Which is described in the table_schema section of a (tabular)datapackage:
 
 ```json
-
 {
+  "profile": "tabular-data-package",
   "title": "Soil observations",
-  "description": "Soil physical and chemical properties measured at sampling locations and depths.",
-  "fields": [
-    {
-      "name": "observation_id",
-      "type": "string",
-      "title": "Observation identifier",
-      "constraints": {
-        "required": true,
-        "unique": true
-      }
-    },
-    {
-      "name": "site_id",
-      "type": "string",
-      "title": "Sampling site identifier"
-    },
-    {
-      "name": "sampling_date",
-      "type": "date",
-      "title": "Sampling date",
-      "format": "default"
-    },
-    {
-      "name": "depth_top_cm",
-      "type": "number",
-      "title": "Upper sampling depth",
-      "unit": "cm"
-    },
-    {
-      "name": "depth_bottom_cm",
-      "type": "number",
-      "title": "Lower sampling depth",
-      "unit": "cm"
-    },
-    {
-      "name": "N",
-      "type": "number",
-      "title": "Total nitrogen concentration",
-      "description": "Total nitrogen in soil.",
-      "unit": "g/kg",
-      "soil:propertyURI": "https://example.org/properties/total-nitrogen",
-      "soil:methodURI": "https://example.org/methods/total-nitrogen-method",
-      "soil:methodDescription": "Validated laboratory method for total nitrogen."
-    },
-    {
-      "name": "P",
-      "type": "number",
-      "title": "Extractable phosphorus concentration",
-      "unit": "mg/kg",
-      "soil:propertyURI": "https://example.org/properties/extractable-phosphorus",
-      "soil:methodURI": "https://example.org/methods/olsen-phosphorus"
-    },
-    {
-      "name": "K",
-      "type": "number",
-      "title": "Exchangeable potassium concentration",
-      "unit": "mg/kg",
-      "soil:propertyURI": "https://example.org/properties/exchangeable-potassium",
-      "soil:methodURI": "https://example.org/methods/ammonium-acetate-potassium"
-    },
-    {
-      "name": "bulk_density",
-      "type": "number",
-      "title": "Soil bulk density",
-      "unit": "g/cm3",
-      "soil:propertyURI": "https://example.org/properties/soil-bulk-density",
-      "soil:methodURI": "https://example.org/methods/core-bulk-density"
-    },
-    {
-      "name": "clay",
-      "type": "number",
-      "title": "Clay fraction",
-      "unit": "%",
-      "soil:propertyURI": "https://example.org/properties/clay-content",
-      "soil:methodURI": "https://example.org/methods/particle-size-analysis"
+  "description": "Soil physical and chemical properties measured at sampling locations and depths",
+  "resources": [{
+    "name": "data",
+    "path": "data.csv",
+    "schema": {
+      "fields": [{
+          "name": "observation_id",
+          "type": "string",
+          "title": "Observation identifier",
+          "constraints": {
+            "required": true,
+            "unique": true
+          }
+        },
+        {
+          "name": "site_id",
+          "type": "string",
+          "title": "Sampling site identifier"
+        },
+        {
+          "name": "sampling_date",
+          "type": "date",
+          "title": "Sampling date",
+          "format": "default"
+        },
+        {
+          "name": "depth_top_cm",
+          "type": "number",
+          "title": "Upper sampling depth",
+          "unit": "cm"
+        },
+        {
+          "name": "depth_bottom_cm",
+          "type": "number",
+          "title": "Lower sampling depth",
+          "unit": "cm"
+        },
+        {
+          "name": "N",
+          "type": "number",
+          "title": "Total nitrogen concentration",
+          "description": "Total nitrogen in soil.",
+          "unit": "g/kg",
+          "sosa:observedProperty": "https://example.org/properties/total-nitrogen",
+          "sosa:hasProcedure": "https://example.org/methods/total-nitrogen-method"
+        },
+        {
+          "name": "P",
+          "type": "number",
+          "title": "Extractable phosphorus concentration",
+          "unit": "mg/kg",
+          "sosa:observedProperty": "https://example.org/properties/extractable-phosphorus",
+          "sosa:hasProcedure": "https://example.org/methods/olsen-phosphorus"
+        },
+        {
+          "name": "K",
+          "type": "number",
+          "title": "Exchangeable potassium concentration",
+          "unit": "mg/kg",
+          "sosa:observedProperty": "https://example.org/properties/exchangeable-potassium",
+          "sosa:hasProcedure": "https://example.org/methods/ammonium-acetate-potassium"
+        },
+        {
+          "name": "bulk_density",
+          "type": "number",
+          "title": "Soil bulk density",
+          "unit": "g/cm3",
+          "sosa:observedProperty": "https://example.org/properties/soil-bulk-density",
+          "sosa:hasProcedure": "https://example.org/methods/core-bulk-density"
+        },
+        {
+          "name": "clay",
+          "type": "number",
+          "title": "Clay fraction",
+          "unit": "%",
+          "sosa:observedProperty": "https://example.org/properties/clay-content",
+          "sosa:hasProcedure": "https://example.org/methods/particle-size-analysis"
+        }],
+      "primaryKey": "observation_id"
     }
-  ],
-  "primaryKey": "observation_id",
-  "missingValues": ["", "NA"]
+  }]
 }
-
 ```
 
 In the above example we added 2 extensions to the core schema. 
-- soil:propertyURI
-- soil:methodURI
+- sosa:observedProperty
+- sosa:hasProcedure
+
+Both aspects are borrowed from the [SSN/SOSA](https://www.w3.org/TR/vocab-ssn-2023) ontology.
 
 These properties enrich the metadata format with specific properties relevant to observation data. In some cases tableschema:rdfType is used to reference a soil property, but this is not optimal. In stead we suggest to extend the schema for both the observed property as well as the observation method. 
