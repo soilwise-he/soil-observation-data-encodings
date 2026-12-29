@@ -11,19 +11,18 @@ At the core of environmental information systems across environmental media, we 
 
 Simple Properties are often integrated into the data model for the Spatial Object, e.g. the model for a soil site may include attributes containing information on the organization responsible for maintaining the site.
 
-Observation data from field campaigns or analysis on soil samples from laboratories is typically captured according to the Observations, Measurements and Samples (OMS) principles. For each observation or measurement at minimal the Observed Property, the Observing Procedure, the Feature-of-Interest (the Spatial Object on which the observation or measurement has been performed), and the result with the relevant unit-of-measure is captured. In order to avoid duplication, concepts such as the Observed Property, the Observing Procedure or applicable unit-of-measure are usually provided via a registry; a reference to the relevant entry is provided with the data.
+Observation data from field campaigns or analysis on soil samples from laboratories is typically captured according to the Observations, Measurements and Samples (OMS) principles. For each observation or measurement at minimal the `Observable Property`, the `Observing Procedure`, the `Feature-of-Interest` (the Spatial Object on which the observation or measurement has been performed), and the result with the relevant `unit-of-measure` is captured. In order to avoid duplication, concepts such as the `Observable Property`, the `Observing Procedure` or applicable `unit-of-measure` are usually provided via a registry; a reference to the relevant entry in this registry is provided with the data.
 
 Various encoding conventions exist to store or exchange such observation data. In this effort we explore a number of these conventions. Including sample code, data and tools.
 
 ## Background
 
-The [Observations Measurements and Samples](https://www.ogc.org/standards/om/) (previously `observations & measurements`) working group of the Open Geospatial Consortium has a long history of interoperability of (sensor) observation data. Over time the group has prepared various editions of the OMS UML model. A model to exchange interoperable observation data. 
+The [OGC/ISO Observations Measurements and Samples](https://www.ogc.org/standards/om/, ISO 19156:2023) (previously `Observations & Measurements`) working group of the Open Geospatial Consortium has a long history of interoperability of (sensor) observation data. Over time the group has refined the OMS UML model, a model to exchange interoperable observation data. Thematic extensions have been created providing both a set of Spatial Object types as well as applicable `Observable Property` and `Observing Procedure` sets.
 
-Adopting one of the models for your (research) data has three benefits.
-
-- The models assist in identifying what aspects are typically captured on an observation: which `property` is observed, how can you reference the `feature of interest`, which `unit of measure` is used, which `procedure` is used, when and by who has the observation been made. (For some soil properties the selected procedure effects the result or uncertainty substantially).
+Adopting one of the models for research data has the following benefits:
+- The models assist in identifying what aspects are typically captured on an observation: which `Observable Property` is observed utilizing which `Observing Procedure` on which `Feature-of-Interest`, in which `unit-of-measure` the result values are provided, as well as when and by whom has the observation been made. (Note: For some soil properties the procedure used substantially effects the result or uncertainty thereof).
 - When you encode the above information in standardised ways, other users (humans and machines) can easily locate and understand the information
-- Various software tools are available which support workflows on standardised observation data, such as conversion tools, validation tools, visualisation tools. So you don't need to write custom software or data models.
+- Various software tools are available which support workflows on standardised observation data, such as conversion tools, validation tools, provision APIs, visualisation tools, so you don't need to write custom software or data models.
 
 [Read more about OMS principles](./COMMON)
 
@@ -32,10 +31,10 @@ Adopting one of the models for your (research) data has three benefits.
 
 The INSPIRE Soil, ISO 28258 and GloSIS data models are each based on the OMS core datamodel, and thus largely interoperable. But there are also notable differences between the models.
 
-The main difference between the INSPIRE and ISO 28258 models pertains to the spatial features defined to represent aspects of soil investigations. While there is clear consensus on the core FeatureTypes required, specifically Site, Plot, Profile and ProfileElements (Layers and Horizons), the 2 models then diverge on various aspects:
-- Specimen: only provided under ISO 28258
-- Derived Types: DerivedSoilProfile, SoilDerivedObject, SoilBody only available under INSPIRE
-- Soil Mapping: SoilMap with the associated classes SoilMappingUnitCategory, SoilTypologicalUnit and SoilMappingUnit are only provided under ISO 28258
+The main difference between the INSPIRE and ISO 28258 models pertains to the spatial features defined to represent aspects of soil investigations. While there is clear consensus on the core `FeatureTypes` required, specifically `Site`, `Plot`, `Profile` and `ProfileElements` (`Layers` and `Horizons`), the 2 models then diverge on various aspects:
+- `Specimen`: only provided under ISO 28258
+- Derived Types: `DerivedSoilProfile`, `SoilDerivedObject`, `SoilBody` only available under INSPIRE
+- Soil Mapping: `SoilMap` with the associated classes `SoilMappingUnitCategory`, `SoilTypologicalUnit` and `SoilMappingUnit` are only provided under ISO 28258
 - Projects and related Analysis Requests are only provided under ISO 28258
 
 [Read more about the differences in common encodings](./COMMON/SoilDataModels.md)
