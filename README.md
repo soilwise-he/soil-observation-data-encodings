@@ -2,7 +2,18 @@
 
 Authors: Kathi Schleidt, Max Vercruyssen, Paul van Genuchten
 
-Observation data from field campaigns or analysis on soil samples from laboratories is typically captured according to the Observations, Measurements and Samples (OMS) principles. For each observation or measurement at minimal the observed property, the observation procedure, the feature or interest, and the result with the relevant unit is captured. Various encoding conventions exist to store or exchange such observation data. In this effort we explore a number of these conventions. Including sample code, data and tools.
+At the core of environmental information systems across environmental media, we see a recurrent pattern pertaining to data requirements. The system can be broken down into the following core concepts:
+- Spatial Objects (also referred to as Features): a digital representation of real world objects relevant to the domain. Usually consists of basic identification information together with geometry. These objects differ in dependence on the thematic domain, e.g., when dealing with water data, these will be water related objects such as rivers, lakes or aquifers. For the soil domain there is a detailed model for the representation of soil sites, plots, profiles as well as layers and horizons. In addition, wider spatial objects such as soil bodies are defined.
+  - Note: in some cases, Objects without spatial reference are utilized. A typical case are Specimens that have been taken from a real-world Spatial Object for the purpose of further analysis in a laboratory. In these cases, the Specimens reference the Spatial Object they were extracted (sampled) from, assuring real-world context.
+- Properties on these Objects: in addition to identification and geometry, additional information on the Spatial Objects is required. Experience has shown that these properties fall into two distinct categories:
+  - Simple Properties requiring only the provision of a simple value: examples of such properties could be administrative information, e.g., responsible parties, but could also include general classification information without further provenance such as land cover classifications.
+  - Properties requiring additional contextual information: cases where contextual information is essential include various measurements, where the value without information on the unit-of-measurement or measurement method becomes meaningless.
+
+Simple Properties are often integrated into the data model for the Spatial Object, e.g. the model for a soil site may include attributes containing information on the organization responsible for maintaining the site.
+
+Observation data from field campaigns or analysis on soil samples from laboratories is typically captured according to the Observations, Measurements and Samples (OMS) principles. For each observation or measurement at minimal the Observed Property, the Observing Procedure, the Feature-of-Interest (the Spatial Object on which the observation or measurement has been performed), and the result with the relevant unit-of-measure is captured. In order to avoid duplication, concepts such as the Observed Property, the Observing Procedure or applicable unit-of-measure are usually provided via a registry; a reference to the relevant entry is provided with the data.
+
+Various encoding conventions exist to store or exchange such observation data. In this effort we explore a number of these conventions. Including sample code, data and tools.
 
 ## Background
 
