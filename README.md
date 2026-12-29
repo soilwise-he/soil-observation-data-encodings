@@ -45,9 +45,9 @@ We explore some of the commonly used encodings and how to traverse between them.
 The encodings explored are: 
 
 - [Annotated tabular data](#annotated-tabular-data)
-- [RO-Crate](#ro-crate---isa-profile)
-- FAIR Digital Objects
-- DataPackage - TableSchema
+- [RO-Crate](#ro-crate)
+- [FAIR Digital Objects](#fair-digital-objects)
+- [DataPackage - TableSchema](#datapackage---tableSchema)
 - [OMS as GML](#oms-as-gml)
 - [SensorThings API](#sensor-things-api-sta)
 - [Relational databases](#relational-databases)
