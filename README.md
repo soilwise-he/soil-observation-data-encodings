@@ -176,7 +176,7 @@ Other relevant ontologies in this domain are [iMash](https://archive.researchdat
 
 Some alternative/complemetary models used to describe observation data in our domains, but not further explored here, are:
 - The [ISA (Investigation, Study, Assay)](https://isa-tools.org) framework is a platform designed for managing experimental metadata in life sciences, environmental, and biomedical research.
-- The Observation class in [schema.org](https://schema.org/Observation) aims to capture observation data, including unit and measurement method
-- [GBIF/EML](https://doi.org/10.35035/doc-ynvs-eh84) aims to collect information about biological organisms observed in a specific area at a given time
+- The Observation class in [schema.org](https://schema.org/Observation) aims to capture observation data, including unit and measurement method. However, this model continues to morph over time, and clean alignment with OMS is not possible.
+- [GBIF/DwC/EML](https://doi.org/10.35035/doc-ynvs-eh84) aims to collect information about biological organisms observed in a specific area at a given time
 - [MIAPPE (Minimum Information About Plant Phenotyping Experiments)](https://www.miappe.org/) is a data standard designed to harmonize data from plant phenotyping experiments
 
