@@ -131,11 +131,11 @@ FAIR Digital Objects originate from the academic FAIR community. Where RO-Crate 
 
 ### OMS as GML
 
-Traditionally data following the UML based models are exchanged via a GML/XML encoding. The OGC [Web Feature Service (WFS)](https://www.ogc.org/standards/wfs) protocol is typically used to exchange such GML documents. 
+Traditionally data following the UML based models are exchanged via a GML/XML encoding. The OGC [Sensor Observation Service](https://www.ogc.org/standards/sos/) protocol is typically used to exchange observational data encoded in such GML documents, although the OGC [Web Feature Service (WFS)](https://www.ogc.org/standards/wfs) may also be used.
 
 On the web various datasets are available in this encoding. For example via the [EU data portal](https://data.europa.eu/).
 
-The [Hale Desktop](https://github.com/halestudio/hale) software is an interesting utility to create or consume these GML documents.
+The [Hale Desktop](https://github.com/halestudio/hale) software is an interesting utility to create or consume these GML documents. This software is also often used to transform other formats, e.g., GeoPackage encoding, to standardized XML encodings, e.g. to align with INSPIRE data.
 
 Over the years challenges have been identified with this encoding, such as complexity of the GML syntax, large file sizes, limited support in common software tools. Newer encodings are explored below to address these challenges.
 
