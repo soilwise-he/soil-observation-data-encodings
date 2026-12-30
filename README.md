@@ -2,6 +2,8 @@
 
 Authors: Kathi Schleidt, Max Vercruyssen, Paul van Genuchten
 
+## Background
+
 At the core of environmental information systems across environmental media, we see a recurrent pattern pertaining to data requirements. The system can be broken down into the following core concepts:
 - **Spatial Features** (in Geo-Informatics, digital objects are referred to as `Features`): a digital representation of real world objects relevant to the domain. Usually consists of basic identification information together with geometry. These `Features` differ in dependence on the thematic domain, e.g., when dealing with water data, these will be water related `Features` such as rivers, lakes or aquifers. For the soil domain there is a detailed `Feature` model for the representation of soil sites, plots, profiles as well as layers and horizons. In addition, wider spatial objects such as soil bodies are defined.
   - Note: in some cases, `Features` without spatial reference are utilized. A typical case are Specimens that have been taken from a real-world Spatial Features for the purpose of further analysis in a laboratory. In these cases, the Specimens reference the Spatial Feature they were extracted (sampled) from, assuring real-world context.
@@ -15,7 +17,7 @@ Observation data from field campaigns or analysis on soil samples from laborator
 
 Various encoding conventions exist to store or exchange such observation data. In this effort we explore a number of these conventions. Including sample code, data and tools.
 
-## Background
+## Standardized Models
 
 The [OGC/ISO Observations Measurements and Samples](https://www.ogc.org/standards/om/, ISO 19156:2023) (previously `Observations & Measurements`) working group of the Open Geospatial Consortium has a long history of interoperability of (sensor) observation data. Over time the group has refined the OMS UML model, a model to exchange interoperable observation data. Thematic extensions have been created providing both a set of Spatial Object types as well as applicable `Observable Property` and `Observing Procedure` sets.
 
