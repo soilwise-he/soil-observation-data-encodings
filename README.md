@@ -19,6 +19,22 @@ Various encoding conventions exist to store or exchange such observation data. I
 
 ## Standardized Models
 
+Above we have explained how environmental information systems rely on a model representing domain features together with a mechanism for adding additional observational data to these features. In the sections below we describe existing standards underpinning these requirements.
+
+### Existing Soil Models: INSPIRE Soil, ISO 28258 and GloSIS
+
+The INSPIRE Soil, ISO 28258 and GloSIS data models are each based on the OMS core datamodel, and thus largely interoperable. All three models were designed sequentially by the soil community over a time-span of about 10 years, whereby each model built on the previous one, retaining what was useful while integrating refinements. While some parts of these models may seem identical, there are also notable differences between the models.
+
+The main difference between the INSPIRE and ISO 28258 models pertains to the spatial features defined to represent aspects of soil investigations. While there is clear consensus on the core `FeatureTypes` required, specifically `Site`, `Plot`, `Profile` and `ProfileElements` (`Layers` and `Horizons`), the 2 models then diverge on various aspects:
+- `Specimen`: only provided under ISO 28258
+- Derived Types: `DerivedSoilProfile`, `SoilDerivedObject`, `SoilBody` only available under INSPIRE
+- Soil Mapping: `SoilMap` with the associated classes `SoilMappingUnitCategory`, `SoilTypologicalUnit` and `SoilMappingUnit` are only provided under ISO 28258
+- Projects and related Analysis Requests are only provided under ISO 28258
+
+[Read more about the differences in common encodings](./COMMON/SoilDataModels.md)
+
+### Observational Data Models
+
 The [OGC/ISO Observations Measurements and Samples](https://www.ogc.org/standards/om/, ISO 19156:2023) (previously `Observations & Measurements`) working group of the Open Geospatial Consortium has a long history of interoperability of (sensor) observation data. Over time the group has refined the OMS UML model, a model to exchange interoperable observation data. Thematic extensions have been created providing both a set of Spatial Object types as well as applicable `Observable Property` and `Observing Procedure` sets.
 
 Adopting one of the models for research data has the following benefits:
@@ -28,18 +44,9 @@ Adopting one of the models for research data has the following benefits:
 
 [Read more about OMS principles](./COMMON)
 
+### Vocabularies for Properties, Procedures and Units
 
-### Differences between INSPIRE Soil, ISO 28258 and GloSIS data models
 
-The INSPIRE Soil, ISO 28258 and GloSIS data models are each based on the OMS core datamodel, and thus largely interoperable. But there are also notable differences between the models.
-
-The main difference between the INSPIRE and ISO 28258 models pertains to the spatial features defined to represent aspects of soil investigations. While there is clear consensus on the core `FeatureTypes` required, specifically `Site`, `Plot`, `Profile` and `ProfileElements` (`Layers` and `Horizons`), the 2 models then diverge on various aspects:
-- `Specimen`: only provided under ISO 28258
-- Derived Types: `DerivedSoilProfile`, `SoilDerivedObject`, `SoilBody` only available under INSPIRE
-- Soil Mapping: `SoilMap` with the associated classes `SoilMappingUnitCategory`, `SoilTypologicalUnit` and `SoilMappingUnit` are only provided under ISO 28258
-- Projects and related Analysis Requests are only provided under ISO 28258
-
-[Read more about the differences in common encodings](./COMMON/SoilDataModels.md)
 
 ## Soil observation data encodings
 
