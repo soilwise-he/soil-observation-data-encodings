@@ -69,7 +69,7 @@ The encodings explored are:
   - [OMS Table](#oms-table)
   - [CSVW - CSV on the Web](#csvw---csv-on-the-web)
   - [R2RML - RDB to RDF Mapping Language](#r2rml---rdb-to-rdf-mapping-language)
--  FAIR Approaches
+- FAIR Approaches
   - [RO-Crate](#ro-crate)
   - [FAIR Digital Objects](#fair-digital-objects)
   - [DataPackage - TableSchema](#datapackage---tableSchema)
