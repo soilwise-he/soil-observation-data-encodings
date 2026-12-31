@@ -42,11 +42,22 @@ Adopting one of the models for research data has the following benefits:
 - When you encode the above information in standardised ways, other users (humans and machines) can easily locate and understand the information
 - Various software tools are available which support workflows on standardised observation data, such as conversion tools, validation tools, provision APIs, visualisation tools, so you don't need to write custom software or data models.
 
-[Read more about OMS principles](./COMMON)
+[Read more about OMS principles](./COMMON/OMS.md)
+
+** NOTE: Write COMMON/OMS.md **
 
 ### Vocabularies for Properties, Procedures and Units
 
+Clear communication relies on common vocabularies, a common language. Environmental data flows require a set of common concepts describing the provided data, e.g.:
+-	`Observable Properties` describing aspects of soil values are determined for, together with the `Observing Procedure` (method) used for their determination
+-	Soil Types, e.g., WRB Reference Soil Groups (RSG) or Soil Texture Classes
+- `Units-of-Measurement`, both for concrete units as well as more generalized `QuantityKind` concepts
 
+While in some cases use of simple strings together with conventions for use may suffice, data FAIRness is greatly enhanced when using terms from commonly agreed resources to represent common concepts.
+
+[Read more about Vocabularies](./COMMON/Vocabs.md) 
+
+** NOTE: Write COMMON/Vocabs.md **
 
 ## Soil observation data encodings
 
