@@ -4,7 +4,7 @@
 
 Based on analysis of CSV files providing soil data, common patterns have been identified. 
 While there is always a central data table, in some cases additional tables are provided. 
-These tables fall into the following 4 categories, reflecting the structure of the [SimpleCSV approach](https://github.com/soilwise-he/soil-observation-data-encodings/blob/main/SimpleCSV/readme.md):
+These tables fall into the following 4 categories, reflecting the structure of the [SimpleCSV approach](https://github.com/soilwise-he/soil-observation-data-encodings/blob/main/ExcelTemplates/readme.md):
 
 **1. General (G):** a table containing general information applicable to the entire file.
 In addition to administrative information, global concepts such as the coordinate reference system (CRS) are often provided at this level.
