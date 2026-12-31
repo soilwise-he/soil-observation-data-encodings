@@ -23,7 +23,7 @@ Above we have explained how environmental information systems rely on a model re
 
 ### Existing Soil Models: INSPIRE Soil, ISO 28258 and GloSIS
 
-The INSPIRE Soil, ISO 28258 and GloSIS data models are each based on the OMS core datamodel, and thus largely interoperable. All three models were designed sequentially by the soil community over a time-span of about 10 years, whereby each model built on the previous one, retaining what was useful while integrating refinements. While some parts of these models may seem identical, there are also notable differences between the models.
+The INSPIRE Soil, ISO 28258 and GloSIS data models are each based on the [OMS core datamodel](#oms-observational-data-model), and thus largely interoperable. All three models were designed sequentially by the soil community over a time-span of about 10 years, whereby each model built on the previous one, retaining what was useful while integrating refinements. While some parts of these models may seem identical, there are also notable differences between the models.
 
 The main difference between the INSPIRE and ISO 28258 models pertains to the spatial features defined to represent aspects of soil investigations. While there is clear consensus on the core `FeatureTypes` required, specifically `Site`, `Plot`, `Profile` and `ProfileElements` (`Layers` and `Horizons`), the 2 models then diverge on various aspects:
 - `Specimen`: only provided under ISO 28258
@@ -33,7 +33,7 @@ The main difference between the INSPIRE and ISO 28258 models pertains to the spa
 
 [Read more about the differences in common encodings](./COMMON/SoilDataModels.md)
 
-### Observational Data Models
+### OMS Observational Data Model
 
 The [OGC/ISO Observations Measurements and Samples](https://www.ogc.org/standards/om/, ISO 19156:2023) (previously `Observations & Measurements`) working group of the Open Geospatial Consortium has a long history of interoperability of (sensor) observation data. Over time the group has refined the OMS UML model, a model to exchange interoperable observation data. Thematic extensions have been created providing both a set of Spatial Object types as well as applicable `Observable Property` and `Observing Procedure` sets.
 
