@@ -65,13 +65,19 @@ We explore some of the commonly used encodings and how to traverse between them.
 The encodings explored are: 
 
 - [Annotated tabular data](#annotated-tabular-data)
-- [RO-Crate](#ro-crate)
-- [FAIR Digital Objects](#fair-digital-objects)
-- [DataPackage - TableSchema](#datapackage---tableSchema)
-- [OMS as GML](#oms-as-gml)
-- [SensorThings API](#sensor-things-api-sta)
-- [Relational databases](#relational-databases)
-- [Semantic web](#semantic-web)
+  - [Excel Templates](#excel-templates)
+  - [OMS Table](#oms-table)
+  - [CSVW - CSV on the Web](#csvw---csv-on-the-web)
+  - [R2RML - RDB to RDF Mapping Language](#r2rml---rdb-to-rdf-mapping-language)
+-  FAIR Approaches
+  - [RO-Crate](#ro-crate)
+  - [FAIR Digital Objects](#fair-digital-objects)
+  - [DataPackage - TableSchema](#datapackage---tableSchema)
+- Relational OMS/SOSA Based Approaches
+  - [OMS as GML](#oms-as-gml)
+  - [SensorThings API](#sensor-things-api-sta)
+  - [Relational databases](#relational-databases)
+  - [Semantic web](#semantic-web)
 
 
 ### Annotated tabular data
@@ -101,13 +107,13 @@ The template approach is an interesting starting point to understand the OMS con
 
 [Read more about the Excel Templates](./ExcelTemplates/)
 
-#### OMS-tab
+#### OMS Table
 
 The work on ExcelTemplates resulted in an approach to capture data model specific metadata on a dataset consisting of one or more csv files containing (soil) observation data. It structures current data dictionary efforts, to make those efforts more reusable.
 
 [Read more about OMS-tab](./OMS-tab/)
 
-#### CSV on the Web
+#### CSVW - CSV on the Web
 
 CSV on the Web (CSV-W) used to be a working group at W3C, which has drafted an approach for annotating CSV data on the Web. The initiative provides a valuable framework of documentation and tooling to enrich tabular data on the web.
 
@@ -115,7 +121,7 @@ Our research on CSV-W indicated that it is possible to use the technology to ann
 
 [Read more about our CSV-W explorations](./CSVW/)
 
-#### R2RML
+#### R2RML - RDB to RDF Mapping Language
 
 [R2RML](https://www.w3.org/TR/r2rml/) is a W3C standard language designed to map relational database content into RDF (Resource Description Framework) datasets. It allows users to define customized mappings that transform relational data into RDF, enabling integration with the Semantic Web. The mappings are expressed as RDF graphs using Turtle syntax. 
 
